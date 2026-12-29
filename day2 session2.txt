@@ -1,0 +1,36 @@
+day2 session2
+OOPS
+SDLC : Agile(model)
+has deadline
+SOLID
+ACID
+
+self variable= self keyword is like this keyword in java
+function and method
+function inside class is method
+function used outside class is function
+method are called using objects
+
+
+constructor
+are called automatically when created object
+constructor: __init__ - - -> example
+purpose is to calculate the memory required and assigns address
+not directly assigned using a ? function which convert it in hexadecimal form
+to initialize memory to method
+for every object in same class one time constructor will be called each
+
+types of variables
+instance variable
+creates separate memory for every object
+object dependant
+cannot be modified
+
+static variable
+not object dependant
+can be accessed via object but cannot modify
+using class name
+memory initialized once
+can be modified
+
+display and show are instance method

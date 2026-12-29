@@ -1,0 +1,10 @@
+day 2 task
+1.where we can declare static variable?
+inside the class but outside the method
+in a constructor by using class name
+in a instance method by using class name or cls variable
+static method by using class name
+
+2.how do we access static variable?
+inside instance method using self or class name
+in a constructor using self 

@@ -1,0 +1,10 @@
+day1:python refresher for problem solving
+day2:OOP in python
+day3:complexity,searching and sorting(3-4 lpa)
+day4:arrays and strings
+day5:linked list
+day6:stack and Queue
+day7:trees
+day8:graphs
+day9:introduction to dynamic programming
+day10:mixed problem solving and final assessment

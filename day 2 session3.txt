@@ -1,0 +1,6 @@
+day 2 session3
+#how many types of arguements we pass in function?
+#4 type : 1.positional ,
+          2.variable lenght ,
+          3.keyword ,
+          4.default

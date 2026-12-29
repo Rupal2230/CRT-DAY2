@@ -1,0 +1,18 @@
+day2
+string is a sequence of characters
+forward means positive indexing and backward is negative indexing
+
+why use looping statement?
+also called iterative statements
+for example 
+print hello world 500 times
+for loop and while loop
+condition checked first
+(do while loop is different it checks in last: checks condition in last, entry point loop)
+when requirement is fixed then use for loop
+while is used when range is not given(file handling and retrieving, menus accessed by customers)
+#membership operator = in or not in
+
+answer
+vowels found in the given string
+length of string
